@@ -1,8 +1,6 @@
 {
   "compilerOptions": {
-    "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
-    "jsx": "react",
     "lib": ["ESNext", "dom"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
@@ -12,7 +10,7 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "ESNext",
-    "types": ["obsidian", "node", "jest"],
+    "types": ["obsidian", "node", "jest"]
   },
   "include": ["src/**/*", "node_modules/@types/jest/index.d.ts"]
 }
