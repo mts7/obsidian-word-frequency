@@ -1,6 +1,6 @@
 {
   "name": "word-frequency",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "type": "module",
   "description": "Count word frequency in current note within Obsidian",
   "main": "main.js",
@@ -38,43 +38,37 @@
     "@eslint/js": "^10.0.1",
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.0",
-    "@rollup/plugin-typescript": "^12.1.2",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-typescript": "^12.3.1",
     "@stryker-mutator/core": "^10.1.1",
     "@stryker-mutator/jest-runner": "^10.1.1",
     "@types/jest": "^30.0.0",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^25.9.9",
-    "@typescript-eslint/eslint-plugin": "^8.26.1",
-    "@typescript-eslint/parser": "^8.26.1",
-    "@wdio/cli": "^9.32.0",
-    "@wdio/globals": "^9.31.3",
-    "@wdio/local-runner": "^9.32.0",
-    "@wdio/mocha-framework": "^9.32.0",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
+    "@types/node": "^26.6.11",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@wdio/cli": "^10.2.0",
+    "@wdio/globals": "^10.2.0",
+    "@wdio/local-runner": "^10.2.0",
+    "@wdio/mocha-framework": "^10.2.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
     "jest": "^30.5.2",
-    "jest-environment-jsdom": "^30.2.0",
-    "mocha": "^10.8.2",
-    "obsidian": "^1.13.0",
-    "prettier": "^3.5.3",
-    "rollup": "^4.59.0",
-    "ts-jest": "^29.2.6",
-    "typescript": "^5.8.2",
-    "typescript-eslint": "^8.26.1",
-    "wdio-obsidian-reporter": "^3.4.0",
-    "wdio-obsidian-service": "^3.4.0",
-    "webdriverio": "^9.32.0"
+    "jest-environment-jsdom": "^30.5.2",
+    "mocha": "^12.0.3",
+    "obsidian": "^1.14.4",
+    "prettier": "^3.10.1",
+    "rollup": "^4.69.1",
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "wdio-obsidian-reporter": "^3.5.0",
+    "wdio-obsidian-service": "^3.5.0",
+    "webdriverio": "^10.2.0"
   },
   "overrides": {
-    "get-uri": {
-      "basic-ftp": "^6.2.4"
-    },
-    "mocha": {
-      "serialize-javascript": "^7.1.4"
-    },
-    "wdio-obsidian-reporter": {
-      "@wdio/spec-reporter": "^9.18.0"
-    }
+    "glob": "^15.0.0",
+    "minimatch": "^11.0.10",
+    "qs": "^6.17.1"
   }
 }
