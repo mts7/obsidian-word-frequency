@@ -489,8 +489,7 @@ describe('WordFrequencyCounter', () => {
         });
 
         it('should split Thai by spaces', () => {
-            const content =
-                'สวัสดีชาวโลก! ขอให้มีวันที่ดี แล้วพบกันใหม่นะ๑๒๓สวัสดี';
+            const content = 'สวัสดีชาวโลก! ขอให้มีวันที่ดี แล้วพบกันใหม่นะ๑๒๓สวัสดี';
             const result = counter.calculateWordFrequencies(content);
             expect(result).toEqual([
                 ['สวสดชาวโลก', 1],
